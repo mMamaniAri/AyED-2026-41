@@ -16,6 +16,11 @@ namespace _3_HotSale
             int max;
             Console.Write("Ingrese la cantidad de productos vendidos: ");
             vendidos = int.Parse(Console.ReadLine());
+            while(vendidos < 1)
+            {
+                Console.Write("Inválido, ingrese la cantidad de productos vendidos: ");
+                vendidos = int.Parse(Console.ReadLine());
+            }
             int[] precios = new int[vendidos];
             for (int i = 0; i < vendidos; i++)
             {
